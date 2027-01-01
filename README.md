@@ -11,7 +11,7 @@ documentation/       gambar alur
 requirements.txt     daftar library
 ```
 
-## Waktu Pertama Dicek
+## Hasil Pengecekan Awal
 Datanya ada 205 baris dan 30 kolom. Ternyata cukup banyak yang perlu dibereskan:
 
 - Ada 17 data kosong: `stroke` 4, `horsepower` 3, `price` 3, `transaction_date` 2, `make` 2, `num-of-doors` 2, dan `horsepower-binned` 1.
