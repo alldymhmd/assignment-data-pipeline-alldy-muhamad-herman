@@ -20,7 +20,7 @@ Datanya ada 205 baris dan 30 kolom. Ternyata cukup banyak yang perlu dibereskan:
 - Penggerak roda ditulis `4wd` dan `AWD`.
 - Tanggalnya pakai beberapa format sekaligus dan masih terbaca sebagai teks.
 
-## Cara Saya Membereskannya
+## Proses Pembersihan Data
 Pertama, semua teks kategori saya jadikan huruf kecil dan spasinya dibuang. `awd` saya gabung ke `4wd`, lalu format tanggalnya disamakan. Setelah itu baris yang dobel saya hapus.
 
 Ringkasannya:
